@@ -16,4 +16,5 @@
 ## 使用说明
 
 - 客户端在离线状态下仍保留完整提示词正文，同时在复制内容末尾附带对应 GitHub 文档链接。
-- 涉及 `$xycut-*`、`xycut-client`、`scripts/client_identity.py` 等标识时，为兼容客户端内置 Skill 目录与身份校验脚本而保留原名。
+- 画布视频与视频模板 Skill 已统一对齐为 `yicut-canvas-video-skill`、`yicut-video-template-skill` 与 `metadata.distribution=yicut-client`，与易出片客户端生成的 `agent-context.json` 及 `scripts/client_identity.py` 一致。
+- 涉及外部开源项目名称（如 `xycut-huabu-skill`）或仍沿用原 ID 的内置 Skill（如 `$xycut-hot-template-skill`、`xycut-sucai-skill`）保持原名以确保兼容。
